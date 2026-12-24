@@ -5,21 +5,21 @@
 class Oura < Formula
   desc "Agent-first CLI and MCP server for the Oura Ring API v2"
   homepage "https://github.com/ouracli/oura"
-  version "0.5.2"
+  version "0.5.3"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ouracli/oura/releases/download/v0.5.2/oura_0.5.2_darwin_amd64.tar.gz"
-      sha256 "ea310568e281c365c80262b038a7b5a0bc3c6d91fa08c5c02ee35299fb7a54a4"
+      url "https://github.com/ouracli/oura/releases/download/v0.5.3/oura_0.5.3_darwin_amd64.tar.gz"
+      sha256 "f47d362ac2d1b2f65bb5b674dc564d4e8579d14a5c8f951e45dac1e1bbf28bb9"
 
       define_method(:install) do
         bin.install "oura"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ouracli/oura/releases/download/v0.5.2/oura_0.5.2_darwin_arm64.tar.gz"
-      sha256 "2b2c7b677f63f6ffe8636ee76828678f1195f9624a725cc88c1aeeab852afb18"
+      url "https://github.com/ouracli/oura/releases/download/v0.5.3/oura_0.5.3_darwin_arm64.tar.gz"
+      sha256 "b69f4dbddf257df036ad9d3bcfe4546e525b4dc3330803b7a4bb5156c12964c7"
 
       define_method(:install) do
         bin.install "oura"
@@ -29,15 +29,15 @@ class Oura < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ouracli/oura/releases/download/v0.5.2/oura_0.5.2_linux_amd64.tar.gz"
-      sha256 "4549501a2167d9b98a6cd7839b6d4633677d833a2fe9305ccfde7549cebf56c7"
+      url "https://github.com/ouracli/oura/releases/download/v0.5.3/oura_0.5.3_linux_amd64.tar.gz"
+      sha256 "c2a2ec5ef54f59a0e3595a06ed5daa87e3817d73e9823a93fbfe40a83e194586"
       define_method(:install) do
         bin.install "oura"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ouracli/oura/releases/download/v0.5.2/oura_0.5.2_linux_arm64.tar.gz"
-      sha256 "a7d030fcc8a5c40984a988f8b3159b7571cc78c63d1e4d7441459453b6e301ab"
+      url "https://github.com/ouracli/oura/releases/download/v0.5.3/oura_0.5.3_linux_arm64.tar.gz"
+      sha256 "15595df7b6d02fec3c1a95be073f23a00d6273497494921a659df495f6c76a80"
       define_method(:install) do
         bin.install "oura"
       end
